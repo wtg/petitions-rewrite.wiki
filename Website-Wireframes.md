@@ -5,10 +5,10 @@ These are the visual mockups of the updated website. Our intention was to create
 
 [Splash Page](https://rpi.box.com/s/odi0s7yriwamkc8e0umnloomw9nu51uh)
 
-[All Petitions Page](https://rpi.app.box.com/file/345956479549)
+[All Petitions Page](https://rpi.box.com/s/014hrjmys3sjrxm8kizv4vw1lf29fj04)
 
-[About Page](https://rpi.app.box.com/file/345976035017)
+[About Page](https://rpi.box.com/s/15laak9ptuxvsxf7e4cxucowvuvzq9fl)
 
-[Search Page](https://rpi.app.box.com/file/345974768565)
+[Search Page](https://rpi.box.com/s/os26m2mtnlw3dwpj53xgp2rm809f38hj)
 
-[Create-A-Petition Page](https://rpi.app.box.com/file/345972767230)
+[Create-A-Petition Page](https://rpi.box.com/s/7ekh5wuhx14efj332tcp88lqdi58rmgz)
