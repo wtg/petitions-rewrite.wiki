@@ -1,3 +1,1 @@
 Welcome to the petitions-rewrite wiki!
-
-[Wireframes](https://www.figma.com/file/SkI1yQvTyIgIj82W1Q28vj3l/RPI-Petitions-Website-Draft?node-id=0%3A1)
