@@ -1,4 +1,4 @@
-Development environment:
+### Development environment:
 
 It's _highly_ recommended that you use [VS Code](https://code.visualstudio.com/docs/setup/setup-overview) and [Git on the command line](https://git-scm.com/downloads) (see `Git resources` below) for development.
 
@@ -9,7 +9,8 @@ Git resources:
 
 There are lots of awesome Git resources and tutorials, so please add your favorites or any that you find useful to this list.
 
-
+### Additional Django Resources:
+* [Official Django Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
 
 
 
