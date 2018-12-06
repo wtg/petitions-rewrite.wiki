@@ -11,6 +11,7 @@ There are lots of awesome Git resources and tutorials, so please add your favori
 
 ### Additional Django Resources:
 * [Official Django Tutorial](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
+* [Models documentation](https://docs.djangoproject.com/en/2.1/topics/db/models/)
 
 
 
