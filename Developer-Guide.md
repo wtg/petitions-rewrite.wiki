@@ -6,6 +6,7 @@ It's _highly_ recommended that you use [VS Code](https://code.visualstudio.com/d
 * [Git basics](http://rogerdudler.github.io/git-guide/)
 * [Git on the command line](https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html)
 * [Git visual guide](http://marklodato.github.io/visual-git-guide/index-en.html)
+* [Git branches](https://learngitbranching.js.org/)
 
 There are lots of awesome Git resources and tutorials, so please add your favorites or any that you find useful to this list.
 
