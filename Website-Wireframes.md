@@ -3,12 +3,12 @@ These are the visual mockups of the updated website. Our intention was to create
 
 ***
 
-[Splash Page](https://rpi.box.com/s/odi0s7yriwamkc8e0umnloomw9nu51uh)
+[Splash Page](https://drive.google.com/file/d/1OnZe962dkc44VFCBuBa-nrlB1-rg0nQd/view?usp=sharing)
 
-[All Petitions Page](https://rpi.box.com/s/014hrjmys3sjrxm8kizv4vw1lf29fj04)
+[All Petitions Page](https://drive.google.com/open?id=1JnxcEZHwlwZVVnfkcf_e8ql-NfddCwn1)
 
-[About Page](https://rpi.box.com/s/15laak9ptuxvsxf7e4cxucowvuvzq9fl)
+[About Page](https://drive.google.com/open?id=1wiRsRssfBJUQBym5AQcxDQdIia5bcpih)
 
-[Search Page](https://rpi.box.com/s/os26m2mtnlw3dwpj53xgp2rm809f38hj)
+[Search Page](https://drive.google.com/open?id=18ew3G48tpBUmbE85DyyvToc5zjVIaMwC)
 
 [Create-A-Petition Page](https://rpi.box.com/s/7ekh5wuhx14efj332tcp88lqdi58rmgz)
