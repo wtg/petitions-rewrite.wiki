@@ -1,1 +1,2 @@
-Welcome to the petitions-rewrite wiki!
+## Welcome to the petitions-rewrite wiki!
+Here you'll find concept work, bug-fixes and ideas leading to the creation of the RPI Petitions website. We add content to this wiki in the hopes that new project members will be able to understand what the spirit of the project and troubleshoot some of the errors past members faced!
