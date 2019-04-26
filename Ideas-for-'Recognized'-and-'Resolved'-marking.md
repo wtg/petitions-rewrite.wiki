@@ -5,3 +5,4 @@ With the tags on the petitions marked in red. To keep things simple, I recommend
 For petitions that have been resolved, a.k.a. a decision has been made on it, add something a little more concrete, such as the icon of a gavel. For example:
 ![](https://drive.google.com/uc?export=view&id=13C8mallJZ-enSYkhlEsnPlP-O-ewsUWk)
 (The gavel icon is from [here](https://www.iconsdb.com/red-icons/gavel-2-icon.html))
+No petition should be marked as _both_ recognized and resolved: just one or the other. Remember that in order to be resolved, a petition must have been recognized first.
